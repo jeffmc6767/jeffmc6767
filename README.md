@@ -1,8 +1,8 @@
 ## Hi there 👋
 
-Hi im Jacy and I like designing cool stuff.
+Hi im Jacy and I like designing and building cool stuff.
 
-So far, I've  designed custom PCB's, cadded cool projects and vibe coded some cool stuff(might be private though). 
+So far, I've  designed custom PCB's, cadded cool projects and vibe coded some cool stuff. 
 
 I am the lead programmer and cadder on my vrc team!
 
