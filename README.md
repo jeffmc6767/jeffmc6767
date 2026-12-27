@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-![Top Languages](./profile/top-langs.svg)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=jeffmc6767&layout=compact)
 
 Hi im Jacy and I like designing and building cool stuff.
 
