@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![Top Languages](./profile/top-langs.svg)
+
 Hi im Jacy and I like designing and building cool stuff.
 
 So far, I've  designed custom PCB's, cadded cool projects and vibe coded some cool stuff. 
