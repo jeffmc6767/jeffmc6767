@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=jeffmc6767&layout=compact)
 
 Hi im Jacy and I like designing and building cool stuff.
 
@@ -10,3 +9,4 @@ I am the lead programmer and cadder on my vrc team!
 
 Hope you find something cool in my GitHub!
 
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=jeffmc6767&layout=compact)
